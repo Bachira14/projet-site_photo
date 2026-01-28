@@ -1,0 +1,56 @@
+{
+  "utilisateurs": [
+    {
+      "id": "1e49",
+      "prenom": "aka",
+      "emailUser": "phenixnguifo@gmail.com",
+      "motDePasse": "1234",
+      "confirmMotPasse": "1234"
+    },
+    {
+      "id": "2ef3",
+      "prenom": "bryannguifo@gmail.com",
+      "emailUser": "bryannguifo@gmail.com",
+      "motDePasse": "bryan",
+      "confirmMotPasse": "bryan"
+    }
+  ],
+  "publications": [
+    {
+      "id": "0deb",
+      "about": "bien",
+      "imgPublication": "https://i.pinimg.com/736x/86/2b/8b/862b8bb743cd15787af12a90406e628a.jpg",
+      "idutilisateurs": "1e49",
+      "datepublication": "2025-11-30T00:50:41.686Z",
+      "likepublication": 0,
+      "auteur": "aka"
+    },
+    {
+      "id": "3510",
+      "about": "ouais",
+      "imgPublication": "https://i.pinimg.com/736x/6b/61/a0/6b61a02db05918979153193629af36ce.jpg",
+      "idutilisateurs": "1e49",
+      "datepublication": "2025-11-30T01:04:54.225Z",
+      "likepublication": 0,
+      "auteur": "aka"
+    },
+    {
+      "id": "3c50",
+      "about": "Mal",
+      "imgPublication": "https://i.pinimg.com/736x/1e/32/fb/1e32fb8f22bc019960e755602bc8ea94.jpg",
+      "idutilisateurs": "1e49",
+      "datepublication": "2025-11-30T01:06:09.614Z",
+      "likepublication": 0,
+      "auteur": "aka"
+    },
+    {
+      "id": "a0f1",
+      "about": "Pas mal",
+      "imgPublication": "https://i.pinimg.com/1200x/39/2b/b5/392bb52810f478ead242ff9f3b08b628.jpg",
+      "idutilisateurs": "2ef3",
+      "datepublication": "2025-12-04T17:31:01.110Z",
+      "likepublication": 0,
+      "auteur": "bryannguifo@gmail.com"
+    }
+  ]
+}
